@@ -11,10 +11,10 @@ This website introduces me to visitors and reveals my interests, hobbies and per
 - Get in Touch
 - Footer
 ## Technologies used
-HTML: For the structure and content of the website.
-CSS: For the styling and presentation.
-Git: For version control.
-GitHub: For storing and sharing my project.
+- **HTML:** For the structure and content of the website.
+- **CSS:** For the styling and presentation.
+- **Git:** For version control.
+- **GitHub:** For storing and sharing my project.
 ## Project Objective
 To improve my web development skills and experience in git and github.
 ## Author
