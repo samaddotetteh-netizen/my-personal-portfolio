@@ -1,0 +1,156 @@
+body{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color:pink;
+}
+h1{
+    text-align: center;
+    color:#d8f400;
+}
+h1{
+    color: #f11515;
+    margin-bottom: 16px;
+}
+.f-y{
+    color:#22a1b2;
+}
+
+ul{
+    list-style-type: square;
+    padding-left: 40px;
+}
+.profile-picture{
+    width:280px;
+    height:280px;
+    object-fit: cover;
+    border-radius:50%;
+    border: 6px solid white;
+    box-shadow: 0 5px 20px #e91e6333;
+}
+.project-card{
+    background-color: white;
+    border: 2px solid lightpink;
+    border-radius: 20px;
+    padding: 25px;
+    width: 70%;
+    max-width: 600px;
+    margin: 20px auto;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.project-card h3{
+    color: #c2185b;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+.project-card p{
+    color: #444444;
+    font-size: 18px;
+    line-height: 1.6;
+}
+.about-text{
+    background-color: #fff0f5;
+    color: #444444;
+    font-size: 18px;
+    line-height: 1.8;
+    padding: 25px;
+    border-radius: 15px;
+    border-left: 5px solid #c2185b;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    background-color: #008b78;
+}
+form {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    max-width: 700px;
+}
+
+form label {
+    font-weight: bold;
+    color: #b22222;
+}
+
+form input,
+form textarea {
+    width: 95%;
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+}
+
+form textarea {
+    resize:vertical;
+}
+
+form button {
+    background-color: #22a1b2;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #d8f400;
+    color: #222;
+}
+footer {
+    background-color: darkolivegreen ;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 40px;
+}
+.activities {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 30px;
+}
+.activity-card {
+    background-color: white;
+    border: 2px solid lightpink;
+    border-radius: 20px;
+    padding: 30px;
+    width: 45%;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+.activity-card h2 {
+    color: #c2185b;
+    font-size: 26px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.activity-card ul {
+    list-style-type: none;
+    padding: 0;
+}
+.activity-card li {
+    font-size: 18px;
+    color: #444444;
+    padding: 12px;
+    margin-bottom: 10px;
+    background-color: #fff0f5;
+    border-radius: 10px;
+}
+.activity-card li:hover {
+    background-color: #f8bbd0;
+    color: #c2185b;
+}
